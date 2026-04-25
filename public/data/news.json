@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "campus-media",
+    "title": "В университете открылась студенческая медиалаборатория",
+    "category": "Образование",
+    "date": "2026-04-20",
+    "preview_image": "/images/news-campus-preview.svg",
+    "full_image": "/images/news-campus-full.svg",
+    "summary": "Новая площадка поможет студентам готовить новости, подкасты и фотоистории."
+  },
+  {
+    "slug": "tech-forum",
+    "title": "Прошел форум молодых разработчиков",
+    "category": "Технологии",
+    "date": "2026-04-18",
+    "preview_image": "/images/news-tech-preview.svg",
+    "full_image": "/images/news-tech-full.svg",
+    "summary": "Участники представили проекты по веб-разработке, аналитике данных и информационной безопасности."
+  },
+  {
+    "slug": "city-volunteers",
+    "title": "Стартовала городская волонтерская программа",
+    "category": "Город",
+    "date": "2026-04-15",
+    "preview_image": "/images/news-city-preview.svg",
+    "full_image": "/images/news-city-full.svg",
+    "summary": "Добровольцы будут помогать на культурных событиях и образовательных мероприятиях."
+  }
+]
